@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="EK POINT SERVICES (EKPS) — Prestations de services à Abobo N'Dotré : Mobile Money, impression, photocopie, scan, saisie et distribution NeoLife.">
+<meta name="theme-color" content="#092b70">
+<title>EK POINT SERVICES (EKPS) | Vos services, en un seul endroit</title>
+<style>
+:root{--blue:#092b70;--red:#d92727;--yellow:#ffd21a;--green:#138443;--ink:#172033;--muted:#5e6878;--paper:#f5f7fb}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);background:#fff;line-height:1.6}
+a{color:inherit;text-decoration:none}.wrap{width:min(1120px,92%);margin:auto}
+header{background:#fff;position:sticky;top:0;z-index:10;box-shadow:0 3px 18px #10234a14}
+.nav{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.brand{font-weight:900;font-size:1.2rem;color:var(--blue);line-height:1.1}.brand span{color:var(--red)}.brand small{display:block;font-size:.68rem;letter-spacing:2px;color:#536078;margin-top:5px}
+nav{display:flex;gap:22px;align-items:center;font-weight:700;font-size:.92rem}nav a:hover{color:var(--red)}
+.btn{display:inline-block;background:var(--green);color:#fff;padding:13px 20px;border-radius:999px;font-weight:800;box-shadow:0 7px 18px #1384432c}.btn.blue{background:var(--blue)}.btn:hover{transform:translateY(-1px)}
+.hero{background:linear-gradient(120deg,#082767 0%,#10479a 65%,#0b8a58 100%);color:white;padding:78px 0 70px;position:relative;overflow:hidden}
+.hero:after{content:"";position:absolute;width:420px;height:420px;border:55px solid #ffffff12;border-radius:50%;right:-100px;top:-160px}
+.hero-grid{display:grid;grid-template-columns:1.35fr .85fr;gap:40px;align-items:center;position:relative;z-index:1}
+.eyebrow{display:inline-block;background:#ffffff1c;border:1px solid #ffffff55;padding:7px 13px;border-radius:30px;font-size:.82rem;font-weight:800;letter-spacing:.5px}
+h1{font-size:clamp(2.35rem,5vw,4.4rem);line-height:1.04;margin:20px 0}.hero h1 span{color:var(--yellow)}.hero p{font-size:1.12rem;color:#e8efff;max-width:650px}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}.hero .btn{background:var(--yellow);color:#172033}.hero .btn.outline{background:transparent;border:1px solid #ffffffa8;color:white;box-shadow:none}
+.hero-card{background:white;color:var(--ink);border-radius:24px;padding:26px;box-shadow:0 20px 60px #00153d55;border-top:7px solid var(--yellow)}
+.hero-card strong{display:block;font-size:1.35rem;color:var(--blue);margin-bottom:8px}.hero-card p{color:var(--muted);font-size:.98rem;margin:0}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}.chip{background:#edf3ff;color:var(--blue);font-size:.8rem;font-weight:800;padding:7px 10px;border-radius:20px}
+section{padding:70px 0}.section-head{text-align:center;max-width:720px;margin:0 auto 36px}.section-head .kicker{color:var(--green);font-weight:900;text-transform:uppercase;letter-spacing:1.4px;font-size:.78rem}.section-head h2{font-size:clamp(1.8rem,3vw,2.6rem);color:var(--blue);line-height:1.15;margin:9px 0}.section-head p{color:var(--muted);margin:0}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.card{padding:25px;border:1px solid #e5eaf2;border-radius:18px;background:#fff;box-shadow:0 8px 25px #13264a08}.icon{width:48px;height:48px;display:grid;place-items:center;border-radius:14px;background:#edf3ff;font-size:1.5rem}.card h3{color:var(--blue);margin:14px 0 8px}.card p{color:var(--muted);margin:0}.card ul{padding-left:19px;color:var(--muted);margin-bottom:0}
+.networks{background:var(--paper)}.network-row{display:grid;grid-template-columns:repeat(5,1fr);gap:12px}.network{background:white;border:1px solid #e3e9f2;border-radius:15px;padding:18px 10px;text-align:center;font-weight:900;color:var(--blue)}.network:nth-child(2){color:#bd8200}.network:nth-child(4){color:#0799bd}.network:nth-child(5){color:#16864a}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:38px;align-items:center}.about-panel{background:linear-gradient(145deg,#092b70,#12539b);border-radius:24px;color:white;padding:32px}.about-panel h3{font-size:1.65rem;margin:0 0 12px}.about-panel p{color:#e4edff}.documents{display:flex;flex-wrap:wrap;gap:9px;margin-top:20px}.documents span{background:#138443;color:white;padding:8px 12px;border-radius:20px;font-size:.85rem;font-weight:800}
+.contact{background:#082767;color:white}.contact .section-head h2{color:white}.contact .section-head p{color:#d7e3ff}.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px}.contact-box{padding:25px;border:1px solid #ffffff30;background:#ffffff0d;border-radius:18px}.contact-box h3{margin-top:0;color:var(--yellow)}.contact-box p{margin:8px 0;color:#e7efff}.contact-box a{font-weight:800;color:white;text-decoration:underline;text-underline-offset:3px}
+footer{background:#061c49;color:#cbd6ed;padding:24px 0;text-align:center;font-size:.9rem}footer strong{color:white}
+@media(max-width:800px){nav{display:none}.hero{padding:58px 0}.hero-grid,.about-grid,.contact-grid{grid-template-columns:1fr}.cards{grid-template-columns:1fr 1fr}.network-row{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:520px){.cards{grid-template-columns:1fr}.hero-card{padding:21px}.hero-actions .btn{width:100%;text-align:center}.nav{min-height:66px}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+<a class="brand" href="#accueil">EK <span>POINT</span> SERVICES<small>EK POINT SERVICES · EKPS</small></a>
+<nav><a href="#services">Services</a><a href="#entreprise">L'entreprise</a><a href="#contact">Contact</a></nav>
+<a class="btn" href="https://wa.me/2250584320877">WhatsApp</a>
+</div></header>
+<main>
+<section class="hero" id="accueil"><div class="wrap hero-grid">
+<div><span class="eyebrow">ENTREPRISE INDIVIDUELLE (EI)</span>
+<h1>Vos services,<br><span>en un seul endroit !</span></h1>
+<p>Bienvenue chez <strong>EK POINT SERVICES (EKPS)</strong>, votre partenaire de proximité pour les opérations Mobile Money, les services bureautiques et documentaires, ainsi que les produits NeoLife.</p>
+<div class="hero-actions"><a class="btn" href="https://wa.me/2250584320877?text=Bonjour%20EK%20POINT%20SERVICES%2C%20je%20souhaite%20avoir%20des%20informations.">Écrire sur WhatsApp</a><a class="btn outline" href="#services">Découvrir nos services</a></div>
+</div>
+<div class="hero-card"><strong>EK POINT SERVICES (EKPS)</strong><p>Une entreprise formelle de prestations de services, à votre écoute à Abobo N'Dotré.</p><div class="chips"><span class="chip">RCCM</span><span class="chip">Certificat IDU</span><span class="chip">Annexe IDU</span><span class="chip">PV</span><span class="chip">DFE</span></div></div>
+</div></section>
+
+<section id="services"><div class="wrap"><div class="section-head"><span class="kicker">Ce que nous proposons</span><h2>Nos services</h2><p>Des solutions pratiques pour vos opérations et vos besoins quotidiens.</p></div>
+<div class="cards">
+<article class="card"><div class="icon">💳</div><h3>Mobile Money & transferts</h3><p>Des services de proximité pour vos opérations financières.</p><ul><li>Orange Money</li><li>MTN Money</li><li>Moov Africa</li><li>Wave</li><li>Paytou</li><li>Dépôts, retraits, transferts et paiements selon disponibilité.</li></ul></article>
+<article class="card"><div class="icon">🖨️</div><h3>Services bureautiques</h3><p>Vos travaux de bureau réalisés avec soin.</p><ul><li>Impression noir et couleur</li><li>Photocopie et scan</li><li>Saisie de documents</li><li>Conception de CV</li><li>Reliure et plastification</li><li>Impression de cartes, badges et PVC</li></ul></article>
+<article class="card"><div class="icon">🌱</div><h3>Produits NeoLife</h3><p>Distribution de produits agricoles et de produits de bien-être NeoLife.</p><ul><li>Produits agricoles</li><li>Produits de bien-être</li><li>Informations et accompagnement sur les produits</li></ul></article>
+</div></div></section>
+
+<section class="networks"><div class="wrap"><div class="section-head"><span class="kicker">Nos partenaires de services</span><h2>Mobile Money</h2><p>Retrouvez plusieurs réseaux au même point de service.</p></div><div class="network-row"><div class="network">Orange Money</div><div class="network">MTN Money</div><div class="network">Moov Africa</div><div class="network">Wave</div><div class="network">Paytou</div></div></div></section>
+
+<section id="entreprise"><div class="wrap about-grid"><div><span class="kicker">À propos</span><h2 style="color:var(--blue);font-size:2.3rem;line-height:1.15">Une entreprise de proximité, au service de vos besoins.</h2><p>EK POINT SERVICES (EKPS) est une <strong>Entreprise Individuelle (EI)</strong> spécialisée dans les prestations de services. Notre engagement : vous accueillir avec sérieux, professionnalisme et proximité.</p><p><strong>Gérant :</strong> KONAN KOFFI N'DRI ELIMELEC</p><p><strong>Notre devise :</strong> Votre confiance, notre priorité !</p></div><div class="about-panel"><h3>Une entreprise formelle</h3><p>EK POINT SERVICES dispose des documents administratifs suivants :</p><div class="documents"><span>RCCM</span><span>Certificat IDU</span><span>Annexe IDU</span><span>PV</span><span>DFE</span></div></div></div></section>
+
+<section class="contact" id="contact"><div class="wrap"><div class="section-head"><span class="kicker" style="color:#ffda37">Restons en contact</span><h2>Nous sommes à votre écoute</h2><p>Contactez-nous ou rendez-nous visite à notre point de service.</p></div><div class="contact-grid">
+<div class="contact-box"><h3>📍 Notre adresse</h3><p><strong>Abidjan, Abobo, N'Dotré</strong></p><p>Carrefour Kobakro, en face du Groupe scolaire Michel Vako.</p><p><a href="https://www.google.com/maps/search/?api=1&query=Carrefour+Kobakro+Ndotre+Abobo+Abidjan">Voir sur Google Maps</a></p></div>
+<div class="contact-box"><h3>☎️ Téléphones</h3><p>WhatsApp et appels : <a href="tel:+2250584320877">+225 05 84 32 08 77</a></p><p>Appels uniquement : <a href="tel:+2250702151739">+225 07 02 15 17 39</a></p><p><a href="https://wa.me/2250584320877?text=Bonjour%20EK%20POINT%20SERVICES">Discuter sur WhatsApp</a></p></div>
+</div></div></section>
+</main>
+<footer><div class="wrap"><strong>EK POINT SERVICES (EKPS)</strong> · Vos services, en un seul endroit !<br>© 2026 EK POINT SERVICES — Votre confiance, notre priorité !</div></footer>
+</body></html>
